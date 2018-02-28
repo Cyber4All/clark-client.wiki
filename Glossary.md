@@ -8,4 +8,4 @@
 |**Course**| a _Learning Object_ 15 weeks in length |
 |**Library**| a component that tracks and stores the _Learning Objects_ that a user has downloaded or saved. |
 |**Learning Outcome**| a learning outcome is a precise statement of the student outcomes of the _Learning Object_ based on the Bloom's taxonomy|
-|**Description Note: This will replace Learning Goal| a description is a high level overview of the _Learning Object_ that is returned in search results in the cube |
+|**Description Note: This will replace Learning Goal**| a description is a high level overview of the _Learning Object_ that is returned in search results in the cube |
