@@ -1,4 +1,3 @@
-# CLARK Release Notes
 This page is dedicated to tracking the releases of the CLARK client using a list of change logs with the current version of the client. A template of the release note is available below. Newest releases should be entered at the top of the list. 
 
 # **Release Notes**
