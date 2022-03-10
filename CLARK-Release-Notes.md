@@ -7,7 +7,9 @@ This page is dedicated to tracking the releases of the CLARK client using a list
 
 | clark-client | Changes Introduced|
 |--|--|
-| 1.5.0 | yeet |
+| 1.5.0 | [Editorial Content Pages Master Branch](https://github.com/Cyber4All/clark-client/pull/1239) |
+|| [Remove the empty outcomes on exit of builder](https://github.com/Cyber4All/clark-client/pull/1256) |
+|| [502 Project update description and added logo](https://github.com/Cyber4All/clark-client/pull/1259) |
 
 # Change log Template 
 ## {MM-DD-YYYY} Release
